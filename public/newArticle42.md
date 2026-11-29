@@ -1,10 +1,10 @@
 ---
 title: 退会したのにデータが残る？論理削除と物理削除について調べてみた
 tags:
-  - "DB"
+  - DB
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-11-29T12:18:46+09:00'
+id: f4a5f3aed2c67761dd39
 organization_url_name: null
 slide: false
 ignorePublish: false

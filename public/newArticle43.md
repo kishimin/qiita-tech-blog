@@ -1,11 +1,11 @@
 ---
 title: 脆弱性の評価指標「CVSS」と「EPSS」について調べてみた
 tags:
-  - "セキュリティ"
-  - "脆弱性"
+  - Security
+  - 脆弱性
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-11-30T06:45:23+09:00'
+id: a0e26bc9bc7e0cd63b35
 organization_url_name: null
 slide: false
 ignorePublish: false

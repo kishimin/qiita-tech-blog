@@ -1,11 +1,11 @@
 ---
 title: なぜ『テストを書くと遅い』と『テストを書いた方が早い』で意見が分かれるのか？
 tags:
-  - "自動テスト"
-  - "テスト"
+  - 自動テスト
+  - テスト
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-01T20:53:16+09:00'
+id: 0bdaf10f0a76d2663dec
 organization_url_name: null
 slide: false
 ignorePublish: false

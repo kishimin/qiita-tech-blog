@@ -1,11 +1,11 @@
 ---
 title: 個人開発では、完成度よりも公開を優先してもいいのでは？
 tags:
-  - "個人開発"
-  - "ポエム"
+  - 個人開発
+  - ポエム
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-02T20:12:39+09:00'
+id: 6ec3c77a69922a4520b7
 organization_url_name: null
 slide: false
 ignorePublish: false

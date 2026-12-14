@@ -1,10 +1,10 @@
 ---
 title: ソフトウェアテスト自動化カンファレンス2026で学んだこと
 tags:
-  - "テスト"
+  - テスト
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-15T06:12:44+09:00'
+id: c3c78e4bf48155ed7cd2
 organization_url_name: null
 slide: false
 ignorePublish: false

@@ -1,10 +1,10 @@
 ---
 title: タイムスタンプは電子署名に含まれるのか？
 tags:
-  - "セキュリティ"
+  - Security
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-20T19:20:12+09:00'
+id: 5b50d53099ecb6a4475d
 organization_url_name: null
 slide: false
 ignorePublish: false

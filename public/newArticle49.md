@@ -4,7 +4,7 @@ tags:
   - 個人開発
   - ClaudeCode
   - ATDD
-  - CloudflareWorkers
+  - ループエンジニアリング
   - 形態素解析
 private: false
 updated_at: ""

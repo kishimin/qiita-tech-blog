@@ -43,8 +43,6 @@ https://youtu.be/2JYsGwwPQb4
 | Web        | https://tech-blog-wordcloud.kishimin.workers.dev |
 | リポジトリ | https://github.com/kishimin/tech-blog-wordcloud  |
 
-2026年12月30日の時点で、46記事（Qiita 36、Zenn 10）を解析しています。全記事で一番多かった単語は「テスト」の455回で、次が「AI」の265回でした。
-
 ### 技術スタック
 
 | 区分         | 用途             | 技術                                                             |

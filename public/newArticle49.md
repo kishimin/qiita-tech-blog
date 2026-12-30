@@ -1,5 +1,5 @@
 ---
-title: QiitaとZennの自分の記事をワードクラウドにする「ブログモ」を作った
+title: ATDD × Claude Codeの定期実行で、QiitaとZennの記事をワードクラウドにする「ブログモ」を作ってみた
 tags:
   - 個人開発
   - ClaudeCode

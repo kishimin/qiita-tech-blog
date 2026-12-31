@@ -113,7 +113,9 @@ RUN SYSTEM_DIC=$(.venv/bin/python -c "from pathlib import Path; import sudachidi
 
 最後の `test -s dict/user_dict.dic` で、作成した辞書ファイルが存在し、サイズが0バイトより大きいことを確認します。ファイルが作成されなかった場合や中身が空だった場合は、Dockerイメージのビルドがそこで失敗します。
 
-# ユーザー辞書を読み込む
+# ユーザー辞書を使って形態素解析する
+
+## sudachi.json にユーザー辞書のパスを指定する
 
 先ほど作成したユーザー辞書をSudachiPyで読み込むために、設定ファイル `sudachi.json` に辞書のパスを指定します。
 

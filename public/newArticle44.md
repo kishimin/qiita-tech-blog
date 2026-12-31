@@ -1,5 +1,5 @@
 ---
-title: SudachiPyでユーザー辞書を使ってみた
+title: 「おひさま」を1語として扱いたくてSudachiPyのユーザー辞書を使ってみた
 tags:
   - "SudachiPy"
   - "個人開発"

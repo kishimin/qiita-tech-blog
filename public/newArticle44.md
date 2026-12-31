@@ -135,19 +135,9 @@ RUN SYSTEM_DIC=$(.venv/bin/python -c "from pathlib import Path; import sudachidi
 }
 ```
 
-## コマンドラインで確認する
+## 解析結果を確認する
 
-コンテナ内で `sudachi.json` があるディレクトリに移動し、以下のコマンドを実行します。冒頭の解析結果と比較しやすいように、Pythonで連番、表層形、品詞を同じ形式で出力します。
-
-```bash
-.venv/bin/python - <<'PY'
-from sudachipy import dictionary
-
-tokenizer = dictionary.Dictionary(config_path="sudachi.json").tokenizer()
-for i, word in enumerate(tokenizer.tokenize("おひさま"), start=1):
-    print(f"{i:05d}	surface={word.surface()!r}	part_of_speech={word.part_of_speech()!r}")
-PY
-```
+ユーザー辞書を読み込んで、もう一度「おひさま」を解析してみました。
 
 ```text
 00001	surface='おひさま'	part_of_speech=('名詞', '固有名詞', '一般', '*', '*', '*')

@@ -95,10 +95,11 @@ RUN SYSTEM_DIC=$(.venv/bin/python -c "from pathlib import Path; import sudachidi
 
 先ほど作成したユーザー辞書をSudachiPyで読み込むために、設定ファイル `sudachi.json` に辞書のパスを指定します。
 
-今回は以下のようにファイルを配置しました。
+形態素解析を行う `analyze.py` と設定ファイル `sudachi.json` を同じディレクトリに配置しました。
 
 ```text
 .
+├── analyze.py
 ├── sudachi.json
 └── dict
     ├── user_dict.csv

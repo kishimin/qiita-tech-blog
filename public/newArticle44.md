@@ -141,6 +141,8 @@ RUN SYSTEM_DIC=$(.venv/bin/python -c "from pathlib import Path; import sudachidi
 
 先ほど作成した `sudachi.json` の設定を使うには、`dictionary.Dictionary()` の `config_path` に `sudachi.json` のパスを指定する必要があります。引数を省略すると、SudachiPyはデフォルトの設定を使うため、今回登録した「おひさま」がユーザー辞書から読み込まれません。
 
+[SudachiPyの公式ドキュメントのPythonの例](https://pypi.org/project/SudachiPy/0.7.0/#dictionary-option-python-package)では、`config_path` の別名である `config` を使っています。
+
 https://pypi.org/project/SudachiPy/0.7.0/#user-dictionary
 
 Kotogumoでは、以下のように設定ファイルのパスを指定しています。

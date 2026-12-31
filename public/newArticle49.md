@@ -56,7 +56,7 @@ https://youtu.be/2JYsGwwPQb4
 | 画面         | UI               | React 19、Vite                                                   |
 |              | 描画             | wordcloud2.js                                                    |
 |              | デザイン         | Figma                                                            |
-| テスト       | 単体・結合       | pytest、Vitest                                                   |
+| テスト       | 単体・結合       | pytest、Vitest、React Testing Library                             |
 |              | E2E              | Playwright、axe                                                  |
 |              | ミューテーション | mutmut、StrykerJS                                                |
 | CI/CD        | 検査             | GitHub Actions                                                   |

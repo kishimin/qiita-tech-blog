@@ -32,30 +32,6 @@ agreed_posting_campaign_term: false
 
 # ユーザー辞書を作成する
 
-## 参考にした資料
-
-ユーザー辞書の作成と読み込みには、以下の資料を参考にしました。
-
-**CSVの書き方**
-
-https://github.com/WorksApplications/Sudachi/blob/develop/docs/user_dict_v1.md
-
-https://zenn.dev/sorami/articles/6bdb4bf6c7f207
-
-**辞書のビルド**
-
-https://github.com/WorksApplications/SudachiDict
-
-https://toohsk.hateblo.jp/entry/2019/07/30/114719
-
-https://zenn.dev/hosyan/articles/c54abbb5cac5dd
-
-**辞書の読み込み**
-
-https://github.com/WorksApplications/SudachiPy/blob/develop/sudachipy/resources/sudachi.json
-
-https://github.com/WorksApplications/SudachiPy/blob/develop/docs/tutorial.md
-
 ## CSVに単語を登録する
 
 `dict/user_dict.csv` をUTF-8で作成し、ヘッダーを付けずに1行に1語ずつ記述します。
@@ -167,3 +143,27 @@ def create_tokenizer():
 ```
 
 「お」「ひ」「さま」に分かれていた「おひさま」が、固有名詞1語になりました。
+
+# 参考にした資料
+
+ユーザー辞書の作成と読み込みには、以下の資料を参考にしました。
+
+**CSVの書き方**
+
+https://github.com/WorksApplications/Sudachi/blob/develop/docs/user_dict_v1.md
+
+https://zenn.dev/sorami/articles/6bdb4bf6c7f207
+
+**辞書のビルド**
+
+https://github.com/WorksApplications/SudachiDict
+
+https://toohsk.hateblo.jp/entry/2019/07/30/114719
+
+https://zenn.dev/hosyan/articles/c54abbb5cac5dd
+
+**辞書の読み込み**
+
+https://github.com/WorksApplications/SudachiPy/blob/develop/sudachipy/resources/sudachi.json
+
+https://github.com/WorksApplications/SudachiPy/blob/develop/docs/tutorial.md

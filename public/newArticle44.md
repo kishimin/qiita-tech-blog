@@ -139,13 +139,17 @@ RUN SYSTEM_DIC=$(.venv/bin/python -c "from pathlib import Path; import sudachidi
 
 ## Pythonでユーザー辞書を読み込む
 
-先ほど作成した `sudachi.json` の設定を使うには、`dictionary.Dictionary()` の `config_path` に `sudachi.json` のパスを指定する必要があります。引数を省略すると、SudachiPyはデフォルトの設定を使うため、今回登録した「おひさま」がユーザー辞書から読み込まれません。
-
-[SudachiPyの公式ドキュメントのPythonの例](https://pypi.org/project/SudachiPy/0.7.0/#dictionary-option-python-package)では、`config_path` の別名である `config` を使っています。
+SudachiPyの公式ドキュメントでは、ユーザー辞書の設定方法と、Pythonで設定ファイルを指定する例が紹介されています。
 
 https://pypi.org/project/SudachiPy/0.7.0/#user-dictionary
 
-Kotogumoでは、以下のように設定ファイルのパスを指定しています。
+https://pypi.org/project/SudachiPy/0.7.0/#dictionary-option-python-package
+
+先ほど作成した `sudachi.json` を使うには、`dictionary.Dictionary()` の `config_path` に設定ファイルのパスを指定する必要があります。公式のPythonの例で使われている `config` は `config_path` の別名です。
+
+引数を省略すると、SudachiPyはデフォルトの設定を使います。そのため、先ほど `sudachi.json` の `userDict` に指定した `dict/user_dict.dic` は読み込まれません。
+
+`config_path="sudachi.json"` と書くと、Pythonを実行したディレクトリによっては設定ファイルが見つかりません。そこでKotogumoでは、`Path(__file__).resolve().parent` で `analyze.py` があるディレクトリを取得し、同じ場所にある `sudachi.json` の絶対パスを `str(config)` で文字列にして渡しています。
 
 ```python
 from pathlib import Path
@@ -159,10 +163,6 @@ def create_tokenizer():
     config = SERVICE_DIRECTORY / "sudachi.json"
     return dictionary.Dictionary(config_path=str(config)).tokenizer()
 ```
-
-SudachiPyは `sudachi.json` の `userDict` を見て、`dict/user_dict.dic` を読み込みます。
-
-`config_path="sudachi.json"` と書くと、Pythonを実行したディレクトリによっては設定ファイルが見つかりません。そこで、`Path(__file__).resolve().parent` で `analyze.py` があるディレクトリを取得し、同じ場所にある `sudachi.json` の絶対パスを `str(config)` で文字列にして渡しています。
 
 ## 解析結果を確認する
 

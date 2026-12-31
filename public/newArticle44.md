@@ -67,7 +67,7 @@ https://github.com/WorksApplications/Sudachi/blob/develop/docs/user_dict_v1.md
 
 [コストの説明](https://github.com/WorksApplications/Sudachi/blob/develop/docs/user_dict_v1.md#3-cost-コスト)では、名詞類を登録するときに `5000` ～ `9000` が推奨されています。今回はその範囲の下限である `5000` を指定しました。
 
-公式のV1形式には列番号18（19列目）の項目として同義語グループIDもあります。今回はこの列を省略した上記の18列でビルドできました。
+19列目の同義語グループIDは、公式のV1仕様で省略できると明記されているので、今回は18列でユーザー辞書を作成しました。
 
 ## CSVから辞書ファイルを作成する
 

@@ -38,19 +38,23 @@ agreed_posting_campaign_term: false
 
 **CSVの書き方**
 
-- [Sudachi ユーザー辞書作成方法（V1）](https://github.com/WorksApplications/Sudachi/blob/develop/docs/user_dict_v1.md)
-- [形態素解析器Sudachiのユーザー辞書には文字正規化が必要](https://zenn.dev/sorami/articles/6bdb4bf6c7f207)
+https://github.com/WorksApplications/Sudachi/blob/develop/docs/user_dict_v1.md
+
+https://zenn.dev/sorami/articles/6bdb4bf6c7f207
 
 **辞書のビルド**
 
-- [SudachiDictのシステム辞書の種類と入手方法](https://github.com/WorksApplications/SudachiDict)
-- [SudachiPy でユーザ辞書を作ってみた](https://toohsk.hateblo.jp/entry/2019/07/30/114719)
-- [hosyanさんのユーザー辞書作成例](https://zenn.dev/hosyan/articles/c54abbb5cac5dd)
+https://github.com/WorksApplications/SudachiDict
+
+https://toohsk.hateblo.jp/entry/2019/07/30/114719
+
+https://zenn.dev/hosyan/articles/c54abbb5cac5dd
 
 **辞書の読み込み**
 
-- [SudachiPyの設定ファイル `sudachi.json`](https://github.com/WorksApplications/SudachiPy/blob/develop/sudachipy/resources/sudachi.json)
-- [SudachiPyのチュートリアル](https://github.com/WorksApplications/SudachiPy/blob/develop/docs/tutorial.md)
+https://github.com/WorksApplications/SudachiPy/blob/develop/sudachipy/resources/sudachi.json
+
+https://github.com/WorksApplications/SudachiPy/blob/develop/docs/tutorial.md
 
 ## CSVに単語を登録する
 

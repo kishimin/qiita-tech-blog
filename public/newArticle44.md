@@ -32,13 +32,25 @@ agreed_posting_campaign_term: false
 
 # ユーザー辞書を作成する
 
-以下の記事と公式ドキュメントを参考にしました。
+## 参考にした資料
 
-https://zenn.dev/hosyan/articles/c54abbb5cac5dd
+ユーザー辞書の作成から読み込みまで、調べた内容ごとに参考にした資料をまとめました。
 
-https://zenn.dev/sorami/articles/6bdb4bf6c7f207
+**CSVの各列に何を指定するか**
 
-https://github.com/WorksApplications/Sudachi/blob/develop/docs/user_dict_v1.md
+- [Sudachi ユーザー辞書作成方法（V1）](https://github.com/WorksApplications/Sudachi/blob/develop/docs/user_dict_v1.md)
+- [形態素解析器Sudachiのユーザー辞書には文字正規化が必要](https://zenn.dev/sorami/articles/6bdb4bf6c7f207)
+
+**CSVからユーザー辞書を作成する方法**
+
+- [SudachiDictのシステム辞書の種類と入手方法](https://github.com/WorksApplications/SudachiDict)
+- [SudachiPy でユーザ辞書を作ってみた](https://toohsk.hateblo.jp/entry/2019/07/30/114719)
+- [hosyanさんのユーザー辞書作成例](https://zenn.dev/hosyan/articles/c54abbb5cac5dd)
+
+**作成した辞書を読み込んで解析する方法**
+
+- [SudachiPyの設定ファイル `sudachi.json`](https://github.com/WorksApplications/SudachiPy/blob/develop/sudachipy/resources/sudachi.json)
+- [SudachiPyのチュートリアル](https://github.com/WorksApplications/SudachiPy/blob/develop/docs/tutorial.md)
 
 ## CSVに単語を登録する
 

@@ -135,9 +135,30 @@ RUN SYSTEM_DIC=$(.venv/bin/python -c "from pathlib import Path; import sudachidi
 }
 ```
 
+## Pythonでユーザー辞書を読み込む
+
+Kotogumoでは、ブログの本文からワードクラウド用の単語を取り出す `build_word_cloud_text()` の中で、以下の `create_tokenizer()` を呼び出しています。
+
+```python
+from pathlib import Path
+
+from sudachipy import dictionary
+
+SERVICE_DIRECTORY = Path(__file__).resolve().parent
+
+
+def create_tokenizer():
+    config = SERVICE_DIRECTORY / "sudachi.json"
+    return dictionary.Dictionary(config_path=str(config)).tokenizer()
+```
+
+`config_path` に指定するのは、設定ファイル `sudachi.json` のパスです。SudachiPyはこのファイルの `userDict` を見て、`dict/user_dict.dic` を読み込みます。
+
+`config_path="sudachi.json"` と書くと、Pythonを実行したディレクトリによっては設定ファイルが見つかりません。そこで、`Path(__file__).resolve().parent` で `analyze.py` があるディレクトリを取得し、同じ場所にある `sudachi.json` の絶対パスを `str(config)` で文字列にして渡しています。
+
 ## 解析結果を確認する
 
-ユーザー辞書を読み込んで、もう一度「おひさま」を解析してみました。
+`create_tokenizer()` で作成したトークナイザーで、もう一度「おひさま」を解析してみました。
 
 ```text
 00001	surface='おひさま'	part_of_speech=('名詞', '固有名詞', '一般', '*', '*', '*')
@@ -145,14 +166,14 @@ RUN SYSTEM_DIC=$(.venv/bin/python -c "from pathlib import Path; import sudachidi
 
 「お」「ひ」「さま」に分かれていた「おひさま」が、固有名詞1語になりました。
 
-## Pythonから確認する
+## どの辞書が使われたか確認する
 
 すでに標準辞書でも1語になる単語を登録した場合、分割結果だけではどちらの辞書が使われたのかわかりません。そこで、`dictionary_id()` で単語の出どころも確認してみます。
 
 ```python
-from sudachipy import dictionary
+from analyze import create_tokenizer
 
-tokenizer = dictionary.Dictionary(config_path="sudachi.json").tokenizer()
+tokenizer = create_tokenizer()
 for word in tokenizer.tokenize("おひさま"):
     print(word.surface(), word.dictionary_id())
 ```

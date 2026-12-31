@@ -141,9 +141,9 @@ RUN SYSTEM_DIC=$(.venv/bin/python -c "from pathlib import Path; import sudachidi
 
 SudachiPyの公式ドキュメントでは、ユーザー辞書の設定方法と、Pythonで設定ファイルを指定する例が紹介されています。
 
-https://pypi.org/project/SudachiPy/0.7.0/#user-dictionary
+https://github.com/WorksApplications/sudachi.rs/blob/v0.7.0/python/README.md#user-dictionary
 
-https://pypi.org/project/SudachiPy/0.7.0/#dictionary-option-python-package
+https://github.com/WorksApplications/sudachi.rs/blob/v0.7.0/python/README.md#dictionary-option-python-package
 
 先ほど作成した `sudachi.json` を使うには、`dictionary.Dictionary()` の `config_path` に設定ファイルのパスを指定する必要があります。公式のPythonの例で使われている `config` は `config_path` の別名です。
 

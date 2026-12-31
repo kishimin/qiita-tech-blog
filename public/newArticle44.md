@@ -36,6 +36,8 @@ agreed_posting_campaign_term: false
 
 https://zenn.dev/hosyan/articles/c54abbb5cac5dd
 
+https://zenn.dev/sorami/articles/6bdb4bf6c7f207
+
 https://github.com/WorksApplications/Sudachi/blob/develop/docs/user_dict_v1.md
 
 ## CSVに単語を登録する

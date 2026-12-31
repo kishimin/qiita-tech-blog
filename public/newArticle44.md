@@ -95,11 +95,10 @@ RUN SYSTEM_DIC=$(.venv/bin/python -c "from pathlib import Path; import sudachidi
 
 先ほど作成したユーザー辞書をSudachiPyで読み込むために、設定ファイル `sudachi.json` に辞書のパスを指定します。
 
-形態素解析を行う `analyze.py` と設定ファイル `sudachi.json` を同じディレクトリに配置しました。
+設定ファイルと辞書ファイルは以下のように配置しました。
 
 ```text
 .
-├── analyze.py
 ├── sudachi.json
 └── dict
     ├── user_dict.csv
@@ -119,6 +118,14 @@ RUN SYSTEM_DIC=$(.venv/bin/python -c "from pathlib import Path; import sudachidi
 先ほど作成した `sudachi.json` を使うには、`dictionary.Dictionary()` の `config_path` に設定ファイルのパスを指定する必要があります。
 
 引数を省略すると、SudachiPyはデフォルトの設定を使います。そのため、先ほど `sudachi.json` の `userDict` に指定した `dict/user_dict.dic` は読み込まれません。
+
+形態素解析を行う `analyze.py` と設定ファイル `sudachi.json` を同じディレクトリに配置しました。
+
+```text
+.
+├── analyze.py
+└── sudachi.json
+```
 
 `config_path="sudachi.json"` と書くと、Pythonを実行したディレクトリによっては設定ファイルが見つかりません。そこでKotogumoでは、`Path(__file__).resolve().parent` で `analyze.py` があるディレクトリを取得し、同じ場所にある `sudachi.json` の絶対パスを `str(config)` で文字列にして渡しています。
 

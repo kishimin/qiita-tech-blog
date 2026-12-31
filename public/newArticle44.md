@@ -139,13 +139,7 @@ RUN SYSTEM_DIC=$(.venv/bin/python -c "from pathlib import Path; import sudachidi
 
 ## Pythonでユーザー辞書を読み込む
 
-SudachiPyの公式ドキュメントでは、ユーザー辞書の設定方法と、Pythonで設定ファイルを指定する例が紹介されています。
-
-https://github.com/WorksApplications/sudachi.rs/blob/v0.7.0/python/README.md#user-dictionary
-
-https://github.com/WorksApplications/sudachi.rs/blob/v0.7.0/python/README.md#dictionary-option-python-package
-
-先ほど作成した `sudachi.json` を使うには、`dictionary.Dictionary()` の `config_path` に設定ファイルのパスを指定する必要があります。公式のPythonの例で使われている `config` は `config_path` の別名です。
+先ほど作成した `sudachi.json` を使うには、`dictionary.Dictionary()` の `config_path` に設定ファイルのパスを指定する必要があります。
 
 引数を省略すると、SudachiPyはデフォルトの設定を使います。そのため、先ほど `sudachi.json` の `userDict` に指定した `dict/user_dict.dic` は読み込まれません。
 

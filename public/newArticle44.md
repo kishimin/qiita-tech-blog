@@ -137,15 +137,20 @@ RUN SYSTEM_DIC=$(.venv/bin/python -c "from pathlib import Path; import sudachidi
 
 ## コマンドラインで確認する
 
-コンテナ内で `sudachi.json` があるディレクトリに移動し、`-r` で設定ファイルを指定します。
+コンテナ内で `sudachi.json` があるディレクトリに移動し、以下のコマンドを実行します。冒頭の解析結果と比較しやすいように、Pythonで連番、表層形、品詞を同じ形式で出力します。
 
 ```bash
-echo 'おひさま' | .venv/bin/sudachipy tokenize -r sudachi.json
+.venv/bin/python - <<'PY'
+from sudachipy import dictionary
+
+tokenizer = dictionary.Dictionary(config_path="sudachi.json").tokenizer()
+for i, word in enumerate(tokenizer.tokenize("おひさま"), start=1):
+    print(f"{i:05d}	surface={word.surface()!r}	part_of_speech={word.part_of_speech()!r}")
+PY
 ```
 
 ```text
-おひさま    名詞,固有名詞,一般,*,*,*    おひさま
-EOS
+00001	surface='おひさま'	part_of_speech=('名詞', '固有名詞', '一般', '*', '*', '*')
 ```
 
 「お」「ひ」「さま」に分かれていた「おひさま」が、固有名詞1語になりました。

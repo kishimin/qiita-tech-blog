@@ -139,7 +139,7 @@ RUN SYSTEM_DIC=$(.venv/bin/python -c "from pathlib import Path; import sudachidi
 
 ## Pythonでユーザー辞書を読み込む
 
-Kotogumoでは、ブログの本文からワードクラウド用の単語を取り出す `build_word_cloud_text()` の中で、以下の `create_tokenizer()` を呼び出しています。
+Kotogumoでは、`dictionary.Dictionary()` の `config_path` に `sudachi.json` の絶対パスを渡しています。
 
 ```python
 from pathlib import Path
@@ -154,7 +154,7 @@ def create_tokenizer():
     return dictionary.Dictionary(config_path=str(config)).tokenizer()
 ```
 
-`config_path` に指定するのは、設定ファイル `sudachi.json` のパスです。SudachiPyはこのファイルの `userDict` を見て、`dict/user_dict.dic` を読み込みます。
+SudachiPyは `sudachi.json` の `userDict` を見て、`dict/user_dict.dic` を読み込みます。
 
 `config_path="sudachi.json"` と書くと、Pythonを実行したディレクトリによっては設定ファイルが見つかりません。そこで、`Path(__file__).resolve().parent` で `analyze.py` があるディレクトリを取得し、同じ場所にある `sudachi.json` の絶対パスを `str(config)` で文字列にして渡しています。
 

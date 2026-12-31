@@ -165,21 +165,3 @@ def create_tokenizer():
 ```
 
 「お」「ひ」「さま」に分かれていた「おひさま」が、固有名詞1語になりました。
-
-## どの辞書が使われたか確認する
-
-すでに標準辞書でも1語になる単語を登録した場合、分割結果だけではどちらの辞書が使われたのかわかりません。そこで、`dictionary_id()` で単語の出どころも確認してみます。
-
-```python
-from analyze import create_tokenizer
-
-tokenizer = create_tokenizer()
-for word in tokenizer.tokenize("おひさま"):
-    print(word.surface(), word.dictionary_id())
-```
-
-```text
-おひさま 1
-```
-
-システム辞書のIDは `0`、最初のユーザー辞書のIDは `1` です。これで、今回CSVに登録した「おひさま」が使われていることも確認できました。

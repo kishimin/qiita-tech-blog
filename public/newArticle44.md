@@ -107,7 +107,11 @@ RUN SYSTEM_DIC=$(.venv/bin/python -c "from pathlib import Path; import sudachidi
     && test -s dict/user_dict.dic
 ```
 
-`$(...)` でPythonが出力したパスを受け取り、`-s` でシステム辞書を、`-o` でユーザー辞書の出力先を指定しています。これでイメージをビルドするたびに、CSVから `dict/user_dict.dic` が作成されます。
+`$(...)` でPythonが出力したシステム辞書のパスを受け取り、`SYSTEM_DIC` に代入しています。
+
+`sudachipy ubuild` は、CSVからユーザー辞書を作成するコマンドです。`-s` でシステム辞書のパスを、`-o` でユーザー辞書の出力先を指定します。
+
+最後の `test -s dict/user_dict.dic` で、作成した辞書ファイルが存在し、サイズが0バイトより大きいことを確認します。ファイルが作成されなかった場合や中身が空だった場合は、Dockerイメージのビルドがそこで失敗します。
 
 # ユーザー辞書を読み込む
 

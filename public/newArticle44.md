@@ -1,12 +1,12 @@
 ---
 title: 「おひさま」を1語として扱いたくてSudachiPyのユーザー辞書を使ってみた
 tags:
-  - "SudachiPy"
-  - "個人開発"
-  - "形態素解析"
+  - SudachiPy
+  - 個人開発
+  - 形態素解析
 private: false
-updated_at: ""
-id: null
+updated_at: '2027-01-01T11:11:01+09:00'
+id: d4f97ae87a146b1ef139
 organization_url_name: null
 slide: false
 ignorePublish: false

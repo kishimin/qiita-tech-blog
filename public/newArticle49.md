@@ -11,7 +11,7 @@ updated_at: ""
 id: null
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
@@ -56,7 +56,7 @@ https://youtu.be/2JYsGwwPQb4
 | 画面         | UI               | React 19、Vite                                                   |
 |              | 描画             | wordcloud2.js                                                    |
 |              | デザイン         | Figma                                                            |
-| テスト       | 単体・結合       | pytest、Vitest、React Testing Library                             |
+| テスト       | 単体・結合       | pytest、Vitest、React Testing Library                            |
 |              | E2E              | Playwright、axe                                                  |
 |              | ミューテーション | mutmut、StrykerJS                                                |
 | CI/CD        | 検査             | GitHub Actions                                                   |
@@ -126,12 +126,12 @@ Zipnami から変えたのは次の3つです。
 
 ブログモの開発時に、どの役割でどのモデルが動いたかを Claude Code の実行記録で確認しました。
 
-| 役割 | 使われたモデル |
-| --- | --- |
-| 検証役を呼び出したメインの Claude Code | Opus |
-| AT の作成、コードレビュー、テストレビュー、ADR の執筆 | Opus |
-| TDD による実装、不具合の修正 | Sonnet |
-| 各段階の検証役（`verify-*`） | Haiku |
+| 役割                                                  | 使われたモデル |
+| ----------------------------------------------------- | -------------- |
+| 検証役を呼び出したメインの Claude Code                | Opus           |
+| AT の作成、コードレビュー、テストレビュー、ADR の執筆 | Opus           |
+| TDD による実装、不具合の修正                          | Sonnet         |
+| 各段階の検証役（`verify-*`）                          | Haiku          |
 
 3周という上限は、指示文に書くだけでなく、Hook で数えて4周目を拒否しています。
 
